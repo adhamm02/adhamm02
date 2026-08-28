@@ -298,14 +298,13 @@ Sustainability-focused ML system classifying vehicles into CO₂ emission tiers 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api?username=adhamm02&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhamm02&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="60%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=adhamm02&theme=tokyonight&hide_border=true" width="60%" />
 
 </div>
 
-> Replace `YOUR_GITHUB_USERNAME` above with your actual GitHub username to activate these cards.
 
 ---
 
